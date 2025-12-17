@@ -1,0 +1,11 @@
+flask
+flask-cors
+python-dotenv
+pymongo
+opencv-python-headless
+numpy
+mediapipe
+tensorflow-cpu
+scikit-learn
+requests
+gunicorn
